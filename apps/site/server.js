@@ -38,6 +38,6 @@ app.get("/status", (_req, res) => {
   });
 });
 
-app.listen(port, "0.0.0.0", () => {
+app.listen(port, () => {
   console.log(`Nicelydone Site listening on port ${port}`);
 });
