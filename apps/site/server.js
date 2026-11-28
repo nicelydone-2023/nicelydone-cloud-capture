@@ -22,6 +22,10 @@ app.get("/", (_req, res) => {
 </html>`);
 });
 
+app.get("/up", (_req, res) => {
+  res.status(200).send("ok");
+});
+
 app.get("/health", (_req, res) => {
   res.json({ status: "ok", app: "nicelydone-site" });
 });
@@ -34,6 +38,6 @@ app.get("/status", (_req, res) => {
   });
 });
 
-app.listen(port, "0.0.0.0", () => {
+app.listen(port, () => {
   console.log(`Nicelydone Site listening on port ${port}`);
 });
