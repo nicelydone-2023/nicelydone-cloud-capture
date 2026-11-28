@@ -22,6 +22,10 @@ app.get("/", (_req, res) => {
 </html>`);
 });
 
+app.get("/up", (_req, res) => {
+  res.status(200).send("ok");
+});
+
 app.get("/health", (_req, res) => {
   res.json({ status: "ok", app: "nicelydone-site" });
 });
