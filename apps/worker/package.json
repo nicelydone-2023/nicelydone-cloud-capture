@@ -1,0 +1,14 @@
+{
+  "name": "nicelydone-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nicelydone Worker Express app for Laravel Cloud",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "schedule:report": "node -e \"console.log(new Date().toISOString(), 'Nicelydone scheduled report complete')\""
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
