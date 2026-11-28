@@ -19,6 +19,8 @@ app.get("/status", (_req, res) => {
   res.json({
     service: "nicelydone-api",
     status: "ok",
+    release: "preview",
+    region: process.env.CLOUD_REGION || "unknown",
     timestamp: new Date().toISOString(),
   });
 });
